@@ -1,0 +1,5 @@
+aiogram>=3.13,<4
+python-dotenv>=1.0
+aiosqlite>=0.20
+# PDF (необязательно). WeasyPrint требует системные библиотеки pango/cairo (см. README).
+weasyprint>=62.0
